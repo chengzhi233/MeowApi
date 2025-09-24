@@ -1,5 +1,5 @@
 // routes/minecraft/ping.js
-const { pingMinecraft } = require('../../services/mcPing');
+const { pingMinecraft } = require('../services/mcPing');
 
 module.exports = async (req, res, url) => {
   const host = url.searchParams.get('host');

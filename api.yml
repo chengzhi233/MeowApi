@@ -14,7 +14,7 @@ apis:
         description: 返回语言
     example: /hello?name=Alice&lang=en
 
-  - path: /minecraft/ping
+  - path: /minecraft_ping
     description: 获取 Minecraft 服务器延迟与信息
     params:
       - name: host
