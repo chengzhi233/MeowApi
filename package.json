@@ -1,0 +1,12 @@
+{
+  "name": "chengzhi233_api",
+  "version": "1.0.0",
+  "description": "A API",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

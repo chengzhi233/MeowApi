@@ -1,0 +1,186 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+h1 {
+    background: #3f51b5;
+    color: white;
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 20px;
+}
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+th, td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+th {
+    background: #f0f0f0;
+    font-weight: bold;
+}
+tr:hover td {
+    background: #f9f9ff;
+}
+code {
+    background: #f4f4f4;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+}
+a {
+    color: #3f51b5;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.param-card {
+    margin-bottom: 6px;
+    padding: 6px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    overflow-x: hidden;
+}
+.param-card * {
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+.param-title {
+    font-weight: bold;
+    color: #222;
+}
+.param-type {
+    color: #666;
+    font-size: 12px;
+}
+.required {
+    color: #fff;
+    background: #e53935;
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-left: 4px;
+}
+.default {
+    color: #555;
+    font-size: 11px;
+    margin-left: 6px;
+    background: #eee;
+    padding: 1px 5px;
+    border-radius: 3px;
+}
+.param-desc {
+    margin-top: 3px;
+    color: #444;
+}
+
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+    thead {
+        display: none;
+    }
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        background: white;
+        padding: 10px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        box-sizing: border-box;
+    }
+    td {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        position: relative;
+        border: none;
+        border-bottom: 1px solid #eee;
+        min-height: 40px;
+        padding-left: 40%;
+        overflow-x: hidden;
+    }
+    td:before {
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        width: 35%;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    td:nth-of-type(1):before { content: "路径"; }
+    td:nth-of-type(2):before { content: "描述"; }
+
+    /* 其他列的 param-card 宽度减去左 padding */
+    td:not(:nth-of-type(3)) .param-card {
+        width: calc(100% - 40%);
+        max-width: calc(100% - 40%);
+        box-sizing: border-box;
+    }
+
+    /* 参数列：标题在上，左右对称留白 */
+    td:nth-of-type(3) {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        box-sizing: border-box;
+    }
+    td:nth-of-type(3):before {
+        position: relative;
+        display: block;
+        left: 0;
+        top: 0;
+        width: auto;
+        margin-bottom: 6px;
+        font-weight: bold;
+        content: "参数";
+    }
+    td:nth-of-type(3) .param-card {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    td:nth-of-type(4):before { content: "示例"; }
+
+    code {
+        word-break: break-word;
+        white-space: pre-wrap;
+    }
+}

@@ -1,0 +1,34 @@
+apis:
+  - path: /hello
+    description: 简单的问候接口
+    params:
+      - name: name
+        type: string
+        required: false
+        default: World
+        description: 问候对象
+      - name: lang
+        type: string
+        required: false
+        default: zh
+        description: 返回语言
+    example: /hello?name=Alice&lang=en
+
+  - path: /minecraft/ping
+    description: 获取 Minecraft 服务器延迟与信息
+    params:
+      - name: host
+        type: string
+        required: true
+        description: Minecraft 服务器地址
+      - name: port
+        type: int
+        required: false
+        default: 25565
+        description: 服务器端口
+      - name: protocol
+        type: int
+        required: false
+        default: 763
+        description: 协议版本
+    example: /minecraft/ping?host=mc.hypixel.net
