@@ -13,8 +13,7 @@ apis:
         default: zh
         description: 返回语言
     example: /hello?name=Alice&lang=en
-
-  - path: /minecraft_ping
+  - path: /minecraft-ping
     description: 获取 Minecraft 服务器延迟与信息
     params:
       - name: host
@@ -32,3 +31,45 @@ apis:
         default: 763
         description: 协议版本
     example: /minecraft/ping?host=mc.hypixel.net
+  - path: /img
+    description: 随机获取一张图片
+    params:
+      - name: 无参数
+        type: 无参数
+        required: false
+        default: 无参数
+        description: 无参数
+    example: /img
+  - path: /img-phone
+    description: 随机获取一张竖屏图片
+    params:
+      - name: 无参数
+        type: 无参数
+        required: false
+        default: 无参数
+        description: 无参数
+    example: /img-phone
+  - path: /convert
+    description: 外汇金额换算，<br><a href='https://www.boc.cn/sourcedb/whpj/'>基于中国银行外汇牌价</a>
+    params: 
+      - name: from
+        type: string
+        required: false
+        default: USD
+        description: 源货币代码，如 USD, EUR, JPY 等
+      - name: to
+        type: string
+        required: false
+        default: CNY
+        description: 目标货币代码，如 USD, EUR, JPY 等
+      - name: amount
+        type: number
+        required: false
+        default: 100
+        description: 要转换的金额
+      - name: type
+        type: string
+        required: false
+        default: reference
+        description: 兑换类型:spot(现汇), cash(现钞),reference(所有牌价)
+    example: /convert?from=USD&to=THB&amount=100&type=spot
