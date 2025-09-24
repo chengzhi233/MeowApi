@@ -21,5 +21,5 @@ if (fs.existsSync(configPath)) {
 const PORT = config.port || process.env.PORT || 3000;
 
 createServer(config).listen(PORT, () => {
-  console.log(`API 服务已启动: http://localhost:${PORT}`);
+  console.log(`API 服务已启动于端口：${PORT}`);
 });

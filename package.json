@@ -1,5 +1,5 @@
 {
-  "name": "chengzhi233_api",
+  "name": "meow-api",
   "version": "1.0.0",
   "description": "A API",
   "main": "api.js",
@@ -10,5 +10,7 @@
     "axios": "^1.12.2",
     "cheerio": "^1.1.2",
     "js-yaml": "^4.1.0"
-  }
+  },
+  "author": "chengzhi233",
+  "license": "MIT"
 }
